@@ -4,4 +4,10 @@ h1{
 }
 body{
     background-image: url(img/bg.gif);
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
 }
